@@ -1,0 +1,6 @@
+{
+  "name": "Daily Life Calendar",
+  "description": "Save daily life memories in a calendar with dates, days, mood tracking tags, and image attachments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
